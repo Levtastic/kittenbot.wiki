@@ -4,7 +4,7 @@ This is a complete working module example for the bot, which plays the anagram g
 	# Listens to correct answers from other players to build a word dictionary
 	# Answers if it can solve an anagram
 	#
-	# Made by Michael Fruen (Lev) specifically to annoy everyone playing the game
+	# Made by Lev specifically to annoy everyone playing the game
 	# 2015-03-27
 	
 	import collections, re
